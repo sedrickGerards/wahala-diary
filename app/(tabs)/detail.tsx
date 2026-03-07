@@ -1,5 +1,6 @@
-import { View, Text, Pressable, TextInput, ScrollView, StyleSheet } from 'react-native';
+import { View, Text, Pressable, TextInput, ScrollView } from 'react-native';
 import { useState } from 'react';
+import { styles } from '@/styles/detail.styles';
 
 export default function Detail() {
   const [intensity, setIntensity] = useState(7);
@@ -77,36 +78,3 @@ export default function Detail() {
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: '#f7f7f7' },
-  header: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingVertical: 16, backgroundColor: 'rgba(247, 247, 247, 0.8)', justifyContent: 'space-between' },
-  backBtn: { width: 40, height: 40, alignItems: 'center', justifyContent: 'center' },
-  backIcon: { fontSize: 24, color: '#0f172a' },
-  headerTitle: { fontSize: 18, fontWeight: 'bold', flex: 1, textAlign: 'center', paddingRight: 40 },
-  content: { flex: 1, paddingHorizontal: 24, paddingTop: 16, paddingBottom: 96 },
-  badge: { backgroundColor: 'rgba(93, 111, 82, 0.1)', paddingHorizontal: 12, paddingVertical: 4, borderRadius: 999, alignSelf: 'flex-start', marginBottom: 12 },
-  badgeText: { color: '#5d6f52', fontSize: 14, fontWeight: '600' },
-  title: { fontSize: 30, fontWeight: 'bold', lineHeight: 36, color: '#0f172a', marginBottom: 32 },
-  textAreaContainer: { marginBottom: 32, position: 'relative' },
-  textArea: { backgroundColor: '#fff', borderRadius: 12, borderWidth: 1, borderColor: 'rgba(93, 111, 82, 0.2)', padding: 16, minHeight: 280, fontSize: 16, textAlignVertical: 'top' },
-  intensityCard: { marginBottom: 40, padding: 20, borderRadius: 16, backgroundColor: 'rgba(93, 111, 82, 0.05)', borderWidth: 1, borderColor: 'rgba(93, 111, 82, 0.1)' },
-  intensityHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 24 },
-  intensityTitle: { fontSize: 18, fontWeight: 'bold', color: '#0f172a' },
-  intensityBadge: { backgroundColor: '#fff', paddingHorizontal: 12, paddingVertical: 4, borderRadius: 8, shadowColor: '#000', shadowOffset: { width: 0, height: 1 }, shadowOpacity: 0.05, shadowRadius: 2 },
-  intensityValue: { color: '#5d6f52', fontWeight: 'bold', fontSize: 20 },
-  sliderContainer: { paddingHorizontal: 8 },
-  sliderTrack: { height: 8, backgroundColor: 'rgba(93, 111, 82, 0.2)', borderRadius: 8, overflow: 'hidden' },
-  sliderFill: { height: '100%', backgroundColor: '#5d6f52', borderRadius: 8 },
-  sliderLabels: { flexDirection: 'row', justifyContent: 'space-between', marginTop: 12, paddingHorizontal: 4 },
-  sliderLabel: { fontSize: 12, color: '#64748b', fontWeight: '500' },
-  saveBtn: { paddingVertical: 16, paddingHorizontal: 24, borderRadius: 12, backgroundColor: '#5d6f52', shadowColor: '#5d6f52', shadowOffset: { width: 0, height: 4 }, shadowOpacity: 0.2, shadowRadius: 8 },
-  saveBtnText: { color: '#fff', fontWeight: 'bold', fontSize: 18, textAlign: 'center' },
-  nav: { position: 'absolute', bottom: 0, left: 0, right: 0, backgroundColor: 'rgba(247, 247, 247, 0.95)', borderTopWidth: 1, borderTopColor: 'rgba(93, 111, 82, 0.1)', paddingHorizontal: 16, paddingBottom: 16, paddingTop: 8, flexDirection: 'row', gap: 8 },
-  navItem: { flex: 1, alignItems: 'center', gap: 4 },
-  navItemActive: { flex: 1, alignItems: 'center', gap: 4 },
-  navIcon: { fontSize: 24, opacity: 0.4 },
-  navIconActive: { fontSize: 24 },
-  navLabel: { fontSize: 10, fontWeight: '500', textTransform: 'uppercase', letterSpacing: 0.5, color: '#64748b' },
-  navLabelActive: { fontSize: 10, fontWeight: '500', textTransform: 'uppercase', letterSpacing: 0.5, color: '#5d6f52' },
-});
